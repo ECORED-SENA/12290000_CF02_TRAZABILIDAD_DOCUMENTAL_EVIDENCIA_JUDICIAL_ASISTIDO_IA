@@ -1,1 +1,2 @@
-module.exports = 'Ecored Base PKG'
+module.exports =
+  'Verificación del expediente electrónico, transferencia y cierre documental'

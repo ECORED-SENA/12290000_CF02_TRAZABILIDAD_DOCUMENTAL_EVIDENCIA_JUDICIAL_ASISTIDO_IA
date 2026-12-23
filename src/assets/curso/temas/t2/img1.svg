@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="51" height="51" viewBox="0 0 51 51">
+  <g id="Grupo_1384451" data-name="Grupo 1384451" transform="translate(-214.051 -1545)">
+    <rect id="Rectángulo_465471" data-name="Rectángulo 465471" width="51" height="51" rx="25.5" transform="translate(214.051 1545)" fill="#e1d3b2"/>
+    <g id="signo_de_interrogacion" transform="translate(223.085 1553.912)">
+      <g id="burbuja" transform="translate(-0.025 0.098)">
+        <path id="fondo_burbuja" d="M11.322,33.31A15.91,15.91,0,1,1,16.455,38.5l-5.8,1.6q-1.111.3-.87-.67Z" transform="translate(-8.402 -8.518)" fill="#f0eae6"/>
+        <path id="fondo_burbuja_-_Contorno" data-name="fondo_burbuja - Contorno" d="M16.456,33.078A16.45,16.45,0,0,1,7.94,30.7L2.386,32.238a2.337,2.337,0,0,1-.6.091,1.007,1.007,0,0,1-.84-.368A1.224,1.224,0,0,1,.8,30.869l1.475-5.886a16.488,16.488,0,1,1,14.183,8.1ZM8.028,29.5a.58.58,0,0,1,.307.088,15.3,15.3,0,0,0,8.12,2.335h0A15.331,15.331,0,0,0,27.36,5.8,15.33,15.33,0,0,0,3.389,24.588a.58.58,0,0,1,.068.443L1.924,31.15v0c.045-.007.1-.019.159-.035l5.792-1.6A.58.58,0,0,1,8.028,29.5Z" transform="translate(0.025 -0.098)"/>
+      </g>
+      <g id="circulo" transform="translate(2.539 2.653)">
+        <circle id="fondo_circulo" cx="13.333" cy="13.333" r="13.333" transform="translate(0.595 0.595)" fill="#b99a86"/>
+        <path id="contorno_circulo" d="M53.7,67.625A13.931,13.931,0,0,1,42.1,46.016a.58.58,0,1,1,.967.64,12.754,12.754,0,1,0,3.592-3.592.58.58,0,1,1-.64-.967A13.915,13.915,0,1,1,53.7,67.625Z" transform="translate(-39.77 -39.77)"/>
+        <circle id="punto_contorno" cx="0.58" cy="0.58" r="0.58" transform="translate(3.918 3.918)" fill="#030303"/>
+      </g>
+      <g id="interrogacion" transform="translate(11.281 7.885)">
+        <path id="interrogacion_contorno" d="M180.551,133.652a2.029,2.029,0,0,1-2.029-2.029v-1.159c0-1.454,1.121-2.518,2.2-3.547.186-.177.375-.355.555-.535a.934.934,0,1,0-1.765-.567,2.029,2.029,0,0,1-3.988-.751,4.992,4.992,0,1,1,9.062,3.69,2.032,2.032,0,0,1-.232.288c-.266.274-.554.549-.839.819-.3.286-.73.693-.941.947v.815A2.029,2.029,0,0,1,180.551,133.652Z" transform="translate(-175.494 -120.994)"/>
+        <path id="interrogacion_relleno" d="M197.395,149.337a.87.87,0,0,1-.87-.87v-1.159c0-.956.854-1.767,1.844-2.706.234-.222.471-.447.693-.673a2.093,2.093,0,1,0-3.84-1.485.87.87,0,1,1-1.709-.322,3.833,3.833,0,1,1,6.957,2.833.872.872,0,0,1-.1.123c-.255.263-.531.526-.8.785a6.29,6.29,0,0,0-1.3,1.469l0,1.135A.87.87,0,0,1,197.395,149.337Z" transform="translate(-192.338 -137.839)" fill="#fff"/>
+        <circle id="punto_contorno_inferior" cx="2.029" cy="2.029" r="2.029" transform="translate(3.092 13.495)"/>
+        <circle id="punto_relleno" cx="0.87" cy="0.87" r="0.87" transform="translate(4.252 14.654)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>
