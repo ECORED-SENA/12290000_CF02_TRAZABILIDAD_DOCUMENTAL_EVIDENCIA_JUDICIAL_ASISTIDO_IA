@@ -338,12 +338,6 @@ export default {
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Alejandro Delgado Acosta',
-          cargo: 'Intérprete lenguaje de señas',
-          centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
-        },
-        {
           nombre: 'Jose Eduardo Solano Rivero',
           cargo: 'Animador y productor multimedia',
           centro:

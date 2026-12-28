@@ -43,23 +43,23 @@
               th Evidencia que se necesita
           tbody
             tr.bg-c2
-              td #[b Completo frente a un anexo fuera del índice]
+              td Completo frente a un anexo fuera del índice
               td Unidad e integridad
               td Cotejo entre piezas almacenadas, índice y referencias cruzadas
             tr
-              td #[b Dos versiones sin historial concluyente]
+              td Dos versiones sin historial concluyente
               td Autenticidad y trazabilidad
               td Metadatos de incorporación, usuario, fecha y registro de versiones
             tr.bg-c2
-              td #[b Firma solo gráfica]
+              td Firma solo gráfica
               td Autenticidad e integridad
               td Evidencia del método y del resultado de la verificación
             tr
-              td #[b Controles de acceso sin acreditar]
+              td Controles de acceso sin acreditar
               td Disponibilidad y reserva
               td Lista de roles y permisos; registro de accesos
             tr.bg-c2
-              td #[b Preservación sin acreditar]
+              td Preservación sin acreditar
               td Disponibilidad a largo plazo
               td Respaldo, formato, pruebas de recuperación
       .row.mb-4
@@ -83,7 +83,10 @@
             img(src="@/assets/curso/temas/t2/img4.png", alt="", style="max-width: 450px").m-auto
           .row
             .col-12
-              .p-4.bg-c5
+              .p-4.bg-c11
+                .row
+                  .col-12.bg-c17
+                    p.text-center #[b Confundir ausencia de alertas con ausencia de problemas]
                 p.mb-0 #[b Cómo se manifiesta.] La herramienta no marcó nada, entonces está bien.
                 p.mb-0 #[b Corrección.] Verificar qué revisó y qué no pudo revisar.
         .col-10.col-md-6.col-lg-4.mb-4
@@ -91,7 +94,10 @@
             img(src="@/assets/curso/temas/t2/img5.png", alt="", style="max-width: 450px").m-auto
           .row
             .col-12
-              .p-4.bg-c5
+              .p-4.bg-c11
+                .row
+                  .col-12.bg-c17
+                    p.text-center #[b Confundir coincidencia con autenticidad]
                 p.mb-0 #[b Cómo se manifiesta.] Las huellas coinciden, entonces es original.
                 p.mb-0 #[b Corrección.] Preguntar si ambas copias parten del mismo origen.
         .col-10.col-md-6.col-lg-4.mb-0.mb-lg-0
@@ -99,7 +105,10 @@
             img(src="@/assets/curso/temas/t2/img6.png", alt="", style="max-width: 450px").m-auto
           .row
             .col-12
-              .p-4.bg-c5
+              .p-4.bg-c11
+                .row
+                  .col-12.bg-c17
+                    p.text-center #[b Confundir etiqueta con evidencia]
                 p.mb-0 #[b Cómo se manifiesta.] El sistema dice completo.
                 p.mb-0 #[b Corrección.] Pedir el cotejo que sustenta la etiqueta.
       Separador
@@ -160,7 +169,7 @@
                       figure
                         img(src="@/assets/curso/temas/t1/img11.png", alt="", style="max-width: 80px").m-auto
                     .col
-                      p.text-white #[b Importante]
+                      p.text-white #[b Tener en cuenta]
                       p.text-white.mb-0 Los detalles del Protocolo (resolución de digitalización, formatos, nomenclatura, formato del índice) pueden cambiar entre versiones. Antes de exigirlos en una revisión, se confirma la versión vigente publicada por el Centro de Documentación Judicial.
             .titulo-tercer-nivel.mb-4(data-aos="fade-right")
               img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t2/img3.png')
@@ -295,7 +304,7 @@
                     figure
                       img(src="@/assets/curso/temas/t1/img11.png", alt="", style="max-width: 80px").m-auto
                   .col
-                    p #[b Tener en cuenta]
+                    p #[b Error frecuente]
                     p.mb-0 #[b Error:] aceptar completo porque el sistema no emite advertencias.
                     p.mb-0 #[b Consecuencia:] una pieza no indexada queda fuera de cualquier control.
                     p.mb-0 #[b Detección:] emparejar archivos e índice en las dos direcciones.
@@ -324,27 +333,30 @@
               th Resultado del contraste
           tbody
             tr.bg-c2
-              td #[b 12/03/2024]
+              td 12/03/2024
               td Memorial de actuación
               td Piezas 02 y 03
               td Dos versiones: pendiente
             tr
-              td #[b 18/04/2024]
+              td 18/04/2024
               td Sin registro
               td Pieza 04
               td Documento sin actuación
             tr.bg-c2
-              td #[b Sin fecha]
+              td Sin fecha
               td Incorporación de pruebas
               td Pieza 05 (fuera del índice)
               td Actuación sin pieza indexada
       p.mb-4 La siguiente figura representa los componentes que se contrastan en un expediente electrónico.
-      .row.justify-content-center.mb-5
-        .col-lg-10
+      .row.mb-5
+        .col-12
           .titulo-sexto.color-acento-botones(data-aos="fade-left")
             p.mb-0 #[b Figura 2.] Componentes que se contrastan en un expediente electrónico
-          figure
-            img(src="@/assets/curso/temas/t2/img4.svg", alt="Esquema de los seis componentes que se contrastan en el expediente electrónico. A la izquierda aparecen los archivos almacenados, el índice electrónico firmado y los metadatos de cada pieza. A la derecha se agrupan el historial de versiones y la pista de auditoría, las referencias cruzadas y el control de actuaciones.", style="max-width: 1600px").m-auto
+          .row.mb-2
+            .col-12
+              .p-4.bg-c16
+                figure
+                  img(src="@/assets/curso/temas/t2/img4.svg", alt="Esquema de los seis componentes que se contrastan en el expediente electrónico. A la izquierda aparecen los archivos almacenados, el índice electrónico firmado y los metadatos de cada pieza. A la derecha se agrupan el historial de versiones y la pista de auditoría, las referencias cruzadas y el control de actuaciones.", style="max-width: 1600px").m-auto
       .titulo-tercer-nivel.mb-4(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t2/img3.png')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Expedientes híbridos y digitalización
@@ -422,7 +434,7 @@
                     .col-12
                       p.mb-0 #[b Cómo se reconoce.] Fecha del índice anterior a la última carga.
                       p.mb-0 #[b Condición comprometida.] Integridad.
-            p.mb-0(data-aos="fade-left") Práctica y transferencia. El aprendiz empareja las seis piezas con el índice de EJ-047 y registra las diferencias. Luego transfiere el procedimiento a un expediente híbrido en el que el índice solo lista las piezas electrónicas: ¿qué referencia cruzada permitiría recuperar la unidad del expediente?
+            p.mb-0(data-aos="fade-left") #[b Práctica y transferencia.] El aprendiz empareja las seis piezas con el índice de EJ-047 y registra las diferencias. Luego transfiere el procedimiento a un expediente híbrido en el que el índice solo lista las piezas electrónicas: ¿qué referencia cruzada permitiría recuperar la unidad del expediente?
       Separador
       #t_2_3
       .titulo-segundo.color-acento-botones
@@ -562,7 +574,7 @@
                 p.mb-0 #[b Consecuencia:] se acredita como original una copia.
                 p.mb-0 #[b Detección:] comparar con el historial del sistema.
                 p.mb-0 #[b Prevención:] usar siempre metadatos generados por el sistema y contrastarlos entre sí.
-      p.mb-5(data-aos="fade-left") Razonamiento modelado. Hay dos archivos y una sola actuación registrada. Un especialista descarta responder cuál es la buena y formula dos preguntas verificables: ¿qué usuario y fecha constan para cada carga?, ¿existe copia de seguridad anterior a la segunda carga? Con esas respuestas puede pasar de un indicio a un hallazgo.
+      p.mb-5(data-aos="fade-left") #[b Razonamiento modelado.] Hay dos archivos y una sola actuación registrada. Un especialista descarta responder cuál es la buena y formula dos preguntas verificables: ¿qué usuario y fecha constan para cada carga?, ¿existe copia de seguridad anterior a la segunda carga? Con esas respuestas puede pasar de un indicio a un hallazgo.
       .titulo-tercer-nivel.mb-4(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t2/img3.png')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Leer una pista de auditoría
@@ -581,25 +593,25 @@
               th Situación
           tbody
             tr.bg-c2
-              td #[b 12/03/2024 10:14]
+              td 12/03/2024 10:14
               td U-03
               td Carga
               td Memorial (versión A)
               td Coincide con el índice
             tr
-              td #[b 12/03/2024 16:50]
+              td 12/03/2024 16:50
               td U-03
               td Modificación de metadatos
               td Memorial (versión A)
               td Cambio de descripción
             tr.bg-c2
-              td #[b 14/03/2024 09:02]
+              td 14/03/2024 09:02
               td U-11
               td Carga
               td Memorial (versión B)
               td Sin actuación registrada
             tr
-              td #[b 18/04/2024 08:30]
+              td 18/04/2024 08:30
               td U-07
               td Carga
               td Providencia
@@ -738,19 +750,19 @@
               th Ejemplo para la providencia de EJ-047
           tbody
             tr.bg-c2
-              td #[b Archivo verificado]
+              td Archivo verificado
               td Providencia 18/04/2024, con huella digital SHA-256 registrada
             tr
-              td #[b Método]
+              td Método
               td Verificación de la firma digital con el certificado y la fecha de firma; o consulta al sistema que aplicó la firma electrónica
             tr.bg-c2
-              td #[b Resultado]
+              td Resultado
               td Firma válida, no válida o no verificable, con el motivo
             tr
-              td #[b Momento y responsable]
+              td Momento y responsable
               td Fecha y hora de la verificación; usuario o herramienta
             tr.bg-c2
-              td #[b Límites]
+              td Límites
               td Qué no se verificó (por ejemplo, el contenido de la providencia)
       .row.mb-5
         .col-12(data-aos="fade-right")
@@ -946,25 +958,25 @@
               th Prioridad
           tbody
             tr.bg-c2
-              td #[b Respaldo]
+              td Respaldo
               td No acreditado
               td Pérdida del expediente ante falla
               td Constancia de la última copia y prueba de recuperación
               td Alta
             tr
-              td #[b Roles y permisos]
+              td Roles y permisos
               td No acreditado
               td Modificación o consulta indebidas
               td Lista de roles y registro de accesos
               td Alta
             tr.bg-c2
-              td #[b Formato de los archivos]
+              td Formato de los archivos
               td Parcial
               td Dificultad de lectura futura
               td Inventario de formatos
               td Media
             tr
-              td #[b Reserva del anexo]
+              td Reserva del anexo
               td No acreditado
               td Divulgación indebida
               td Marca de reserva y permisos asociados
@@ -994,15 +1006,15 @@
                     th Decisión
                 tbody
                   tr.bg-c2
-                    td #[b Archivos duplicados por similitud (versiones A y B)]
+                    td Archivos duplicados por similitud (versiones A y B)
                     td Huellas, historial, índice
                     td No depurar; documentar la diferencia
                   tr
-                    td #[b Anexo sin metadatos completos]
+                    td Anexo sin metadatos completos
                     td Metadatos del sistema, constancia de carga
                     td Registrar hallazgo y solicitar constancia
                   tr.bg-c2
-                    td #[b Sin alertas de acceso]
+                    td Sin alertas de acceso
                     td Registro de accesos y permisos
                     td No concluir; solicitar el registro
             .row.mb-4
@@ -1029,12 +1041,15 @@
                       p #[b Para recordar]
                       p.mb-0 Alerta, registro, decisión: la alerta orienta, el registro comprueba, el servidor decide.
       p.mb-4(data-aos="fade-left") La siguiente figura resume el paso de la alerta automatizada a la decisión del servidor.
-      .row.justify-content-center.mb-5
-        .col-lg-10
+      .row.mb-5
+        .col-12
           .titulo-sexto.color-acento-botones(data-aos="fade-left")
             p.mb-0 #[b Figura 3.] De la alerta a la decisión
-          figure
-            img(src="@/assets/curso/temas/t2/img8.svg", alt="Diagrama de flujo de la revisión de una alerta automatizada. El responsable consulta el historial, las huellas y los metadatos del registro original, contrasta la información con la alerta y documenta su decisión con el soporte correspondiente.", style="max-width: 1600px").m-auto
+          .row.mb-2
+            .col-12
+              .p-4.bg-c16
+                figure
+                  img(src="@/assets/curso/temas/t2/img8.svg", alt="Diagrama de flujo de la revisión de una alerta automatizada. El responsable consulta el historial, las huellas y los metadatos del registro original, contrasta la información con la alerta y documenta su decisión con el soporte correspondiente.", style="max-width: 1600px").m-auto
       .titulo-tercer-nivel.mb-4(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t2/img3.png')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Lista de verificación del expediente electrónico
@@ -1058,35 +1073,35 @@
               th Evidencia pendiente
           tbody
             tr.bg-c2
-              td #[b Correspondencia entre piezas e índice]
+              td Correspondencia entre piezas e índice
               td Parcial (anexo fuera del índice)
               td Historial de incorporación del anexo
             tr
-              td #[b Metadatos completos y coherentes]
+              td Metadatos completos y coherentes
               td Parcial
               td Constancias de responsable y evento
             tr.bg-c2
-              td #[b Historial de versiones concluyente]
+              td Historial de versiones concluyente
               td No acreditado
               td Registro de auditoría de las cargas
             tr
-              td #[b Firma verificada con método y resultado]
+              td Firma verificada con método y resultado
               td No acreditado
               td Constancia de verificación
             tr.bg-c2
-              td #[b Integridad de los archivos]
+              td Integridad de los archivos
               td Parcial
               td Huellas registradas en dos momentos
             tr
-              td #[b Controles de acceso]
+              td Controles de acceso
               td No acreditado
               td Lista de roles y registro de accesos
             tr.bg-c2
-              td #[b Respaldo y recuperación]
+              td Respaldo y recuperación
               td No acreditado
               td Constancia de la última copia y prueba
             tr
-              td #[b Formatos de conservación]
+              td Formatos de conservación
               td Parcial
               td Inventario de formatos
       .row.mb-5
@@ -1121,22 +1136,22 @@
               th Decisión de control
           tbody
             tr.bg-c2
-              td #[b Todas las piezas están en el índice]
+              td Todas las piezas están en el índice
               td Cotejo en dos sentidos
               td El anexo de pruebas no figura
               td Registrar hallazgo; solicitar historial de incorporación
             tr
-              td #[b Cada pieza tiene un origen claro]
+              td Cada pieza tiene un origen claro
               td Metadatos y pista de auditoría
               td La versión B carece de actuación asociada
               td Solicitar constancia; conservar ambas versiones
             tr.bg-c2
-              td #[b Los documentos están firmados]
+              td Los documentos están firmados
               td Constancia de verificación
               td Firma gráfica sin método
               td Solicitar la constancia; no afirmar autenticidad
             tr
-              td #[b El expediente está protegido]
+              td El expediente está protegido
               td Roles, accesos, respaldo
               td Sin evidencia
               td Registrar como riesgo alto y solicitar los registros

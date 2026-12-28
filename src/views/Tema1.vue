@@ -71,13 +71,19 @@
         .col-12
           .px-5
             p(data-aos="fade-right") La siguiente figura resume la ruta que sigue el reto integrador en este componente.
-            .row.justify-content-center.mb-4
-              .col-lg-10
+            .row.mb-4
+              .col-12
                 .titulo-sexto.color-acento-botones(data-aos="fade-left")
                   p.mb-0 #[b Figura 1.] Ruta del reto integrador
-                figure
-                  img(src="@/assets/curso/temas/t1/img2.svg", alt="Diagrama de flujo del reto EJ-047. La revisión de las piezas, el índice, la firma y los registros da paso a la verificación del expediente electrónico. Luego se concilia el inventario con el sistema y se prepara la transferencia. El cierre puede ser conforme, condicionado o no conforme.", style="max-width: 1600px").m-auto
-                  figcaption #[b Nota.] Caso ficticio con fines formativos.
+                .row.mb-2
+                  .col-12
+                    .p-4.bg-c16
+                      figure
+                        img(src="@/assets/curso/temas/t1/img2.svg", alt="Diagrama de flujo del reto EJ-047. La revisión de las piezas, el índice, la firma y los registros da paso a la verificación del expediente electrónico. Luego se concilia el inventario con el sistema y se prepara la transferencia. El cierre puede ser conforme, condicionado o no conforme.", style="max-width: 1600px").m-auto
+                .row
+                  .col-12
+                    .p-2.bg-c2
+                      p.mb-0 #[b Nota.] Caso ficticio con fines formativos.
             .row.mb-4
               .col-12(data-aos="fade-right")
                 .p-4.bg-c14
@@ -190,35 +196,35 @@
               th Pregunta del reto que ayuda a responder
           tbody
             tr.bg-c2
-              td #[b Documentos y expediente electrónico]
+              td Documentos y expediente electrónico
               td Cotejo entre piezas, índice y referencias cruzadas
               td ¿Qué contiene realmente el expediente?
             tr
-              td #[b SGDEA, metadatos y trazabilidad]
+              td SGDEA, metadatos y trazabilidad
               td Constancias de responsable y evento; lectura del historial
               td ¿Quién incorporó qué y cuándo?
             tr.bg-c2
-              td #[b Mensajes de datos, firma e integridad]
+              td Mensajes de datos, firma e integridad
               td Constancia de verificación de la firma
               td ¿Qué se puede afirmar de la autenticidad?
             tr
-              td #[b Preservación, acceso y análisis asistido]
+              td Preservación, acceso y análisis asistido
               td Registro de riesgos y contraste de alertas
               td ¿Qué no está acreditado?
             tr.bg-c2
-              td #[b Ciclo vital y transferencias]
+              td Ciclo vital y transferencias
               td Verificación de serie, retención, productor y periodo
               td ¿Con qué instrumento se decide?
             tr
-              td #[b Inventario FUID y conciliación]
+              td Inventario FUID y conciliación
               td Conciliación FUID y sistema
               td ¿Los registros describen lo mismo?
             tr.bg-c2
-              td #[b Preparación y preservación]
+              td Preparación y preservación
               td Controles de preparación
               td ¿Las unidades están listas?
             tr
-              td #[b Verificación y decisión de cierre]
+              td Verificación y decisión de cierre
               td Estado de cierre e incidencias
               td ¿El expediente continúa, se transfiere o se corrige antes?
 

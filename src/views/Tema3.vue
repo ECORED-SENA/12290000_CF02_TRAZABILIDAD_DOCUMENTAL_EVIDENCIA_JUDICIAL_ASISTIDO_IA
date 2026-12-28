@@ -43,22 +43,22 @@
               th Qué se debe resolver
           tbody
             tr.bg-c2
-              td #[b Código de serie]
+              td Código de serie
               td FUID: 900.10 (ficticio)
               td SGDEA: 900.20 (ficticio)
               td Cuál corresponde a la TRD aprobada y por qué difiere
             tr
-              td #[b Fecha final]
+              td Fecha final
               td FUID: 30/05/2024
               td SGDEA: 28/05/2024
               td Cuál es la fecha de cierre y qué evento la sustenta
             tr.bg-c2
-              td #[b Anexo de pruebas]
+              td Anexo de pruebas
               td No inventariado como unidad separada
               td Almacenado, pendiente en el índice
               td Regularizar con autorización y trazabilidad
             tr
-              td #[b Recomendación automatizada]
+              td Recomendación automatizada
               td Transferencia lista
               td Sin soporte citado
               td Contrastar con los controles anteriores
@@ -116,22 +116,28 @@
               SlyderA(tipo="b")
                 .row.justify-content-center.align-items-center.my-lg-4
                   .col-lg-5.mb-4.mb-lg-0
-                    p #[b Archivo de gestión]
-                    p.mb-0 Reúne la documentación de uso continuo en las oficinas productoras.
+                    p #[b Transferencia primaria]
+                    p.mb-0 #[b Qué ocurre.] Pasa del archivo de gestión al archivo central.
+                    p.mb-0 #[b Quién recibe.] El archivo central de la entidad.
+                    p.mb-0 #[b Condición central.] Cumplió el tiempo de retención en gestión y el trámite terminó.
                   .col-lg-5
                     figure
                       img(src="@/assets/curso/temas/t3/img5.png", alt="", style="max-width: 450px").m-auto
                 .row.justify-content-center.align-items-center.my-lg-4
                   .col-lg-5.mb-4.mb-lg-0
-                    p #[b Archivo central]
-                    p.mb-0 Recibe los documentos transferidos desde la gestión, cuya consulta es menos frecuente.
+                    p #[b Transferencia secundaria]
+                    p.mb-0 #[b Qué ocurre.] Pasa del archivo central al histórico.
+                    p.mb-0 #[b Quién recibe.] Archivo histórico (cambia el custodio).
+                    p.mb-0 #[b Condición central.] Cumplió la retención en central y la disposición es conservación total o selección.
                   .col-lg-5
                     figure
                       img(src="@/assets/curso/temas/t3/img6.png", alt="", style="max-width: 450px").m-auto
                 .row.justify-content-center.align-items-center.my-lg-4
                   .col-lg-5.mb-4.mb-lg-0
-                    p #[b Archivo histórico]
-                    p.mb-0 Recibe desde el central los documentos de conservación permanente.
+                    p #[b Disposición final]
+                    p.mb-0 #[b Qué ocurre.] Decisión al agotarse la retención.
+                    p.mb-0 #[b Quién recibe.] No aplica.
+                    p.mb-0 #[b Condición central.] Conservar, seleccionar o eliminar, según la TRD o la TVD.
                   .col-lg-5
                     figure
                       img(src="@/assets/curso/temas/t3/img7.png", alt="", style="max-width: 450px").m-auto
@@ -157,22 +163,22 @@
               th En EJ-047
           tbody
             tr.bg-c2
-              td #[b Serie]
+              td Serie
               td ¿Coincide el código del FUID, el del SGDEA y el de la TRD?
               td No coinciden: pendiente
             tr
-              td #[b Retención]
+              td Retención
               td ¿Se cumplió el tiempo en la fase actual, contado desde el cierre?
               td Depende de la fecha de cierre, aún discutida
             tr.bg-c2
-              td #[b Productor]
+              td Productor
               td ¿Es el despacho que figura en el instrumento?
               td Sí, según el inventario
             tr
-              td #[b Periodo]
+              td Periodo
               td ¿El expediente corresponde al periodo de la versión aplicada?
               td Por confirmar
-      p.mb-4(data-aos="fade-left") Razonamiento modelado. El especialista no pregunta ¿ya pasó el tiempo?, pregunta ¿con qué instrumento, versión y fecha de cierre cuento el tiempo?. Sin la fecha de cierre, ninguna cuenta es defendible; en EJ-047 las dos fuentes difieren en dos días, y esa diferencia, pequeña en apariencia, puede cambiar el año de inicio de la retención si el cierre cae cerca de un fin de año.
+      p.mb-4(data-aos="fade-left") #[b Razonamiento modelado.] El especialista no pregunta ¿ya pasó el tiempo?, pregunta ¿con qué instrumento, versión y fecha de cierre cuento el tiempo?. Sin la fecha de cierre, ninguna cuenta es defendible; en EJ-047 las dos fuentes difieren en dos días, y esa diferencia, pequeña en apariencia, puede cambiar el año de inicio de la retención si el cierre cae cerca de un fin de año.
       .row.mb-4
         .col-12(data-aos="fade-right")
           .p-4.bg-c15
@@ -190,12 +196,15 @@
         .col-12
           .px-5
             p.mb-4 La siguiente figura representa las fases del archivo según el ciclo vital.
-            .row.justify-content-center.mb-5
-              .col-lg-10
+            .row.mb-5
+              .col-12
                 .titulo-sexto.color-acento-botones(data-aos="fade-left")
                   p.mb-0 #[b Figura 4.] Fases del archivo según el ciclo vital
-                figure
-                  img(src="@/assets/curso/temas/t3/img3.svg", alt="Diagrama del ciclo vital de los documentos. El archivo de gestión reúne los de uso continuo en la oficina productora. El archivo central conserva los de consulta menos frecuente durante la retención vigente. El archivo histórico recibe los de conservación permanente.", style="max-width: 1600px").m-auto
+                .row.mb-2
+                  .col-12
+                    .p-4.bg-c16
+                      figure
+                        img(src="@/assets/curso/temas/t3/img3.svg", alt="Diagrama del ciclo vital de los documentos. El archivo de gestión reúne los de uso continuo en la oficina productora. El archivo central conserva los de consulta menos frecuente durante la retención vigente. El archivo histórico recibe los de conservación permanente.", style="max-width: 1600px").m-auto
             .titulo-tercer-nivel.mb-4(data-aos="fade-right")
               img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t2/img3.png')
               h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Disposición final y certificación
@@ -236,7 +245,7 @@
                 p.text-center #[b Eliminación]
                 p.mb-0 #[b Qué exige antes de ejecutarse.] Acto formal, certificado y, en electrónicos, borrado seguro.
                 p.mb-0 #[b Riesgo si se aplica mal.] Pérdida irreversible.
-      p.mb-0(data-aos="fade-left") Práctica y transferencia. El aprendiz clasifica tres situaciones como transferencia primaria, secundaria o disposición final y verifica los cuatro datos para EJ-047. Transfiere el análisis a un expediente cuya TRD fue actualizada después de su cierre. ¿Qué versión aplica y qué registro de cambios debe consultarse?
+      p.mb-0(data-aos="fade-left") #[b Práctica y transferencia.] El aprendiz clasifica tres situaciones como transferencia primaria, secundaria o disposición final y verifica los cuatro datos para EJ-047. Transfiere el análisis a un expediente cuya TRD fue actualizada después de su cierre. ¿Qué versión aplica y qué registro de cambios debe consultarse?
       Separador
       #t_3_3
       .titulo-segundo.color-acento-botones
@@ -313,25 +322,25 @@
               th Acción propuesta
           tbody
             tr.bg-c2
-              td #[b Código de serie]
+              td Código de serie
               td 900.10
               td 900.20
               td TRD aprobada y vigente
               td Verificar la TRD; corregir el registro equivocado con autorización
             tr
-              td #[b Fecha final]
+              td Fecha final
               td 30/05/2024
               td 28/05/2024
               td Registro del evento de cierre
               td Solicitar el registro; no ajustar hasta recibirlo
             tr.bg-c2
-              td #[b Unidades]
+              td Unidades
               td 1 carpeta física y 1 electrónica
               td Incluye un anexo adicional
               td Índice firmado y carpeta
               td Regularizar el anexo y volver a inventariar
             tr
-              td #[b Identificador]
+              td Identificador
               td EJ-047
               td EJ-047
               td Radicación del proceso
@@ -364,17 +373,21 @@
       .row.bg-c4.mb-4
         .col-12
           .px-5
-            .row.justify-content-center.mb-4
-              .col-lg-10
+            .row.mb-4
+              .col-12
                 .titulo-sexto.color-acento-botones(data-aos="fade-left")
                   p.mb-0 #[b Figura 5.] Secuencia de la conciliación
-                figure
-                  img(src="@/assets/curso/temas/t3/img4.svg", alt="Diagrama de siete pasos para conciliar el Formato Único de Inventario Documental y el sistema. Se extraen los datos, se comparan campo por campo, se clasifica la diferencia y se busca la fuente de autoridad. Luego se registra la diferencia sin corregirla, se subsana con autorización y se repite el cotejo.", style="max-width: 1600px").m-auto
+                .row.mb-2
+                  .col-12
+                    .p-4.bg-c16
+                      figure
+                        img(src="@/assets/curso/temas/t3/img4.svg", alt="Diagrama de siete pasos para conciliar el Formato Único de Inventario Documental y el sistema. Se extraen los datos, se comparan campo por campo, se clasifica la diferencia y se busca la fuente de autoridad. Luego se registra la diferencia sin corregirla, se subsana con autorización y se repite el cotejo.", style="max-width: 1600px").m-auto
             .row.align-items-center.mb-4
               .col-lg-6.mb-4.mb-lg-0
                 figure
                   img(src="@/assets/curso/temas/t3/img19.png", alt="", style="max-width: 560px").m-auto
               .col-lg-6
+                p #[b Tipos de diferencias y prioridad]
                 p.mb-0 No todas las diferencias pesan igual. Se priorizan según su efecto sobre la capacidad de recuperar y entender el expediente. Una diferencia de escritura (por ejemplo, un espacio en un código) se corrige con una nota; una diferencia de serie o de fechas extremas puede cambiar la disposición final; una pieza faltante o sobrante compromete la unidad del expediente.
             p.mb-4(data-aos="fade-left") La siguiente tabla organiza los tipos de diferencia según su efecto y su prioridad.
             .titulo-sexto.color-acento-botones(data-aos="fade-left")
@@ -389,22 +402,22 @@
                     th Prioridad
                 tbody
                   tr.bg-c2
-                    td #[b De forma]
+                    td De forma
                     td Código escrito con guion en una fuente y con punto en la otra
                     td Dificulta la búsqueda
                     td Baja
                   tr
-                    td #[b De dato]
+                    td De dato
                     td Fecha final distinta
                     td Puede cambiar el cómputo de la retención
                     td Alta
                   tr.bg-c2
-                    td #[b De contenido]
+                    td De contenido
                     td Anexo presente en el sistema y ausente en el inventario
                     td Compromete la unidad y la entrega
                     td Alta
                   tr
-                    td #[b De identificador]
+                    td De identificador
                     td Radicación distinta
                     td Puede indicar otro expediente
                     td Crítica
@@ -435,25 +448,25 @@
               th Estado de la conciliación
           tbody
             tr.bg-c2
-              td #[b U-01]
+              td U-01
               td Sí
               td Sí
               td Sí
               td Sin diferencias
             tr
-              td #[b U-02]
+              td U-02
               td Sí
               td No (2 días)
               td Sí
               td Pendiente de registro del evento de cierre
             tr.bg-c2
-              td #[b U-03]
+              td U-03
               td No
               td Sí
               td Sí
               td Pendiente de verificar contra la TRD
             tr
-              td #[b U-04]
+              td U-04
               td Sí
               td Sí
               td No (un anexo)
@@ -473,7 +486,7 @@
       #t_3_4
       .titulo-segundo.color-acento-botones
         h2 3.4 Preparación y preservación
-      p.mb-4(data-aos="fade-left") Situación de apertura. Aun con el inventario conciliado, una unidad puede no estar lista: una carpeta con folios fuera de orden, un archivo que no abre, un índice sin firma. Por eso, es necesario controlar la preparación de las unidades físicas y electrónicas.
+      p.mb-4(data-aos="fade-left") #[b Situación de apertura.] Aun con el inventario conciliado, una unidad puede no estar lista: una carpeta con folios fuera de orden, un archivo que no abre, un índice sin firma. Por eso, es necesario controlar la preparación de las unidades físicas y electrónicas.
       .titulo-tercer-nivel.mb-4(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t2/img3.png')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Preparación de la unidad física
@@ -560,27 +573,27 @@
               th Detiene la conformidad si...
           tbody
             tr.bg-c2
-              td #[b Orden]
+              td Orden
               td Folios en la secuencia del trámite
               td Índice con el orden del trámite
               td Hay piezas fuera de secuencia sin explicación
             tr
-              td #[b Integridad]
+              td Integridad
               td Folios completos; sin tachaduras no explicadas
               td Huellas registradas y coincidentes
               td Falta un folio o cambia una huella sin registro
             tr.bg-c2
-              td #[b Índice]
+              td Índice
               td Anotación completa de folios
               td Índice firmado y coincidente con la carpeta
               td El índice no coincide con la unidad
             tr
-              td #[b Metadatos]
+              td Metadatos
               td Rótulos con los datos del inventario
               td Metadatos completos y coincidentes
               td Hay datos distintos entre rótulo, FUID y sistema
             tr.bg-c2
-              td #[b Condiciones de entrega]
+              td Condiciones de entrega
               td Cajas y carpetas adecuadas
               td Formato y medio aptos
               td Una pieza no puede localizarse, abrirse o comprobarse
@@ -672,22 +685,22 @@
               th Verificación posterior
           tbody
             tr.bg-c2
-              td #[b Foliar una pieza sin número]
+              td Foliar una pieza sin número
               td Responsable del expediente
               td Nota con el folio asignado y la fecha
               td Revisar la secuencia de folios
             tr
-              td #[b Corregir un rótulo]
+              td Corregir un rótulo
               td Responsable del archivo
               td Constancia del rótulo anterior y del nuevo
               td Cotejar rótulo, FUID y sistema
             tr.bg-c2
-              td #[b Completar metadatos]
+              td Completar metadatos
               td Responsable del expediente
               td Pista de auditoría y nota
               td Cotejar metadatos con el inventario
             tr
-              td #[b Incorporar un anexo al índice]
+              td Incorporar un anexo al índice
               td Quien tenga competencia sobre el expediente
               td Nueva versión del índice; índice anterior conservado
               td Cotejar índice y carpeta
@@ -705,7 +718,7 @@
               .col
                 p #[b Tener en cuenta]
                 p.mb-0 La entrega se prueba antes de la firma del acta: se abre una muestra de los archivos en el destino y se comparan huellas. Así se evita descubrir problemas de lectura cuando el custodio original ya ha liberado su copia.
-      p.mb-0(data-aos="fade-left") Práctica y transferencia. El aprendiz aplica los cinco controles a la unidad física y a la electrónica de EJ-047 y decide cuáles detienen la conformidad. Transfiere a un caso en el que un archivo electrónico no abre. ¿Qué registra, qué solicita y qué impide?
+      p.mb-0(data-aos="fade-left") #[b Práctica y transferencia.] El aprendiz aplica los cinco controles a la unidad física y a la electrónica de EJ-047 y decide cuáles detienen la conformidad. Transfiere a un caso en el que un archivo electrónico no abre. ¿Qué registra, qué solicita y qué impide?
       Separador
       #t_3_5
       .titulo-segundo.color-acento-botones
@@ -800,19 +813,19 @@
               th Acción y evidencia de subsanación
           tbody
             tr.bg-c2
-              td #[b I-1]
+              td I-1
               td Código de serie distinto entre FUID y SGDEA
               td TRD aprobada y vigente
               td Responsable del archivo
               td Corregir el registro erróneo; nuevo cotejo con ambos
             tr
-              td #[b I-2]
+              td I-2
               td Fecha final distinta (30/05 y 28/05)
               td Registro del evento de cierre
               td Responsable del expediente
               td Aportar el registro; ajustar el campo erróneo con anotación
             tr.bg-c2
-              td #[b I-3]
+              td I-3
               td Anexo fuera del índice
               td Índice firmado, carpeta e historial
               td Responsable del expediente
@@ -862,12 +875,15 @@
                       p #[b Para recordar]
                       p.mb-0 El sistema informa, el registro comprueba, la persona decide y responde. Ningún estado de cierre se delega en una herramienta.
             p.mb-4(data-aos="fade-left") La siguiente figura resume la secuencia que conduce a la decisión de cierre.
-            .row.justify-content-center
-              .col-lg-10
+            .row
+              .col-12
                 .titulo-sexto.color-acento-botones(data-aos="fade-left")
                   p.mb-0 #[b Figura 6.] Secuencia hacia la decisión de cierre
-                figure
-                  img(src="@/assets/curso/temas/t3/img6.svg", alt="Diagrama de la decisión de cierre. Se verifican la serie, la retención, el productor y el período. Se coteja el inventario con el sistema, se controla la preparación y se registran las incidencias. Tras subsanarlas, se repite el cotejo y se decide el estado de cierre.", style="max-width: 1600px").m-auto
+                .row.mb-2
+                  .col-12
+                    .p-4.bg-c16
+                      figure
+                        img(src="@/assets/curso/temas/t3/img6.svg", alt="Diagrama de la decisión de cierre. Se verifican la serie, la retención, el productor y el período. Se coteja el inventario con el sistema, se controla la preparación y se registran las incidencias. Tras subsanarlas, se repite el cotejo y se decide el estado de cierre.", style="max-width: 1600px").m-auto
       .titulo-tercer-nivel.mb-4(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t2/img3.png')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Informe de cierre
@@ -955,17 +971,17 @@
               th Tratamiento
           tbody
             tr.bg-c2
-              td #[b Transferencia lista]
+              td Transferencia lista
               td FUID, TRD, índice firmado, pista de auditoría
               td No, si no recibió esos registros
               td No se acepta; se decide con los controles
             tr
-              td #[b La serie es 900.20]
+              td La serie es 900.20
               td TRD aprobada
               td Solo si recibió la TRD
               td Se contrasta con la TRD
             tr.bg-c2
-              td #[b Las fechas coinciden]
+              td Las fechas coinciden
               td Registro del evento de cierre
               td No, si solo vio el inventario
               td Se contrasta con el registro
